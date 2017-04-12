@@ -1,1 +1,1 @@
-Welcome to the guidelines wiki!
+https://developer.android.com/training/articles/perf-tips.html
