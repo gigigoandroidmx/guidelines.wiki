@@ -1,1 +1,0 @@
-Guia para nuevo proyecto en Android
